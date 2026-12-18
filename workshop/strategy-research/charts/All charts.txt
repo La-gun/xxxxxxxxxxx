@@ -1,0 +1,190 @@
+ALL CHARTS FROM THE BUSINESS PLAN - TEXT EXPORT
+Source: living business plan, https://claude.ai/artifact/4paps7EF8co8E6Hz3eS4r1
+Exported 18 December 2026. Seven charts across three tabs. All figures are as
+shown in the plan; revenue and cost figures are plan assumptions, not results.
+
+==============================================================================
+CHART 1 - BUSINESS MODEL CANVAS   (tab: Business model)
+Title: One trade desk serves importers and exporters through the same partners
+Caption: Business model canvas · both corridors · draft for discussion
+==============================================================================
+WHO WE SERVE AND WHY
+  Customer segments
+    - China importers: market traders, online resellers, solar firms
+    - Agri exporters: sesame, cashew, ginger, hibiscus
+    - Later: SMEs selling to Benin, Togo and Ghana
+  Value proposition (highlighted)
+    - Importers: pay suppliers safely and get the goods you ordered
+    - Exporters: pass inspection and get paid in full, on time
+    - Both: one person runs the paperwork; never holds money
+  Channels and relationships
+    - Walk the markets: Alaba, Computer Village, Trade Fair
+    - WhatsApp channel, TikTok guides
+    - NEPC and SheTrades referrals
+    - Personal service per order; repeat clients and referrals
+HOW WE DELIVER
+  Key activities
+    - Vet suppliers and buyers
+    - Book inspection and lab tests
+    - Form M, NXP and certificates
+    - Onboard clients to licensed payment accounts
+    - Publish guides and scam alerts
+  Key resources
+    - Trusted name in 2-3 markets
+    - Signed partner agreements
+    - Checklists and order tracker
+    - WhatsApp audience of importers and exporters
+    - Lawyer-approved client contract
+  Key partners
+    - Payments: Verto, Fincra, Afriex, Cedar, Grey, Payoneer
+    - Inspection: V-Trust, local labs
+    - Logistics: cargo agents, freight forwarders
+    - Support: NEPC, SheTrades, lawyer
+HOW THE MONEY WORKS
+  Cost structure
+    - Start-up about ₦630k: registration, lawyer, tools
+    - Running ₦100k-₦150k a month: data, transport, ads
+    - Inspection and lab tests passed through at cost
+    - Part-time assistant from about 8 orders a month
+  Revenue streams
+    - Coordination fee per order or shipment (main)
+    - Provider revenue share and referral bonuses
+    - Handling margin on inspections and lab tests
+    - Client funds go straight to licensed providers
+
+==============================================================================
+CHART 2 - GROWTH ROADMAP   (tab: Business model)
+Title: Add exporters only once the China desk runs at 5 orders a month
+Caption: Growth roadmap · 4 phases, 3 gates · timings are planning targets
+==============================================================================
+Phase 1 - China importers (Months 1-3)
+    - Run the 90-day plan
+    - 3 payment partners
+    - Build WhatsApp list
+    - Reach 5 orders a month
+  >> GATE 1: 5+ orders a month, lawyer sign-off held
+Phase 2 - Pilot exporters (Months 4-6) (highlighted)
+    - Pilot 3 exporters
+    - Partner with a lab
+    - First buyer intros
+    - Try the Single Window
+  >> GATE 2: 2 export shipments passed and paid
+Phase 3 - Run both desks (Months 7-12)
+    - Hire an assistant
+    - Register a company
+    - Content for both
+    - Aim for ₦2m+ a month
+  >> GATE 3: ₦2m+ a month, mostly repeat clients
+Phase 4 - Expand (Year 2)
+    - Benin, Togo, Ghana
+    - Northern hub (Kano)
+    - Better partner terms
+    - Review licence options
+
+==============================================================================
+CHART 3 - DEAL WORKFLOW   (tab: Business model)
+Title: Every deal runs in eight steps and the money never passes through you
+Caption: Deal workflow · 8 steps across 4 roles · gap A shown; gap B uses the same steps
+==============================================================================
+Step | Action               | Who (swimlane)
+-----|----------------------|--------------------------
+1    | Capture lead         | You
+2    | Qualify call         | You
+3    | Onboard partner      | Licensed partner
+4    | Vet supplier         | Field and logistics
+5    | Pay supplier         | Client (money moves via partner) (highlighted)
+6    | Ship and documents   | Field and logistics
+7    | Close, invoice       | You
+8    | Monthly review       | You
+Money path: client's account -> licensed partner -> supplier's company account.
+Your fee is invoiced separately.
+
+==============================================================================
+CHART 4 - NIGERIA NON-OIL EXPORTS 2025   (tab: West Africa exporters)
+Title: Cashew and sesame are the crops small exporters can reach
+Caption: NEPC 2025 non-oil export figures via New Telegraph and Nairametrics ·
+         "all other" is the remainder of $6.1bn
+==============================================================================
+Product            | Exports 2025 (US$ bn) | Reachable by small exporters?
+-------------------|-----------------------|------------------------------
+Cocoa              |                 1.990 | No
+Urea fertiliser    |                 1.290 | No
+Cashew             |                 0.457 | Yes
+Sesame             |                 0.300 | Yes
+All other products |                 2.063 | No
+TOTAL              |                 6.100 |
+Cashew and sesame together: US$0.757bn (12% of non-oil exports)
+Note: cocoa and urea are dominated by large processors and two fertiliser plants.
+
+==============================================================================
+CHART 5 - NIGERIA-CHINA IMPORT FLOW   (tab: Tab 1, China importer plan)
+Title: Paying the supplier is where the corridor breaks
+Caption: Nigeria->China import flow · 5 stages · vendor and press figures, 2025-26
+==============================================================================
+1. Source
+   Alibaba, 1688, Yiwu and Guangzhou agents · agent fee 5-10% of order ·
+   inspection about $270-310 a day
+2. Pay the supplier  [WHERE MOST SMALL ORDERS STALL] (highlighted)
+   Form M, then bank wire, fintech or informal RMB agent · days to months ·
+   informal markup 5-10%+
+3. Ship
+   Shared container 35-55 days, about $250-470 per CBM door to door ·
+   air 3-12 days, about $7-16 per kg
+4. Clear customs
+   Lagos ports (Lekki 40.6% of tonnage) · PAAR, duty, 7.5% VAT, levies that
+   keep changing · system outages in 2025
+5. Sell
+   Alaba, Computer Village, Kantin Kwari, online resellers · quality problems
+   surface here, too late to fix
+
+==============================================================================
+CHART 6 - YEAR-ONE REVENUE MODEL   (tab: Tab 1, China importer plan)
+Title: Order coordination earns most of year-one revenue
+Caption: Plan model in this doc · 12 months · assumptions listed below
+Note: month after launch · naira per month · plan assumptions, not results
+==============================================================================
+Month | Order coordination (₦) | Introductions (₦) | Referrals (₦) | Total revenue (₦) | Running costs (₦)
+------|------------------------|-------------------|---------------|-------------------|------------------
+M1    |                      0 |                 0 |             0 |                 0 |          100,000
+M2    |                150,000 |            50,000 |             0 |           200,000 |          100,000
+M3    |                320,000 |           111,200 |             0 |           431,200 |          100,000
+M4    |                470,000 |           133,600 |       112,000 |           715,600 |          150,000
+M5    |                620,000 |           206,000 |       168,000 |           994,000 |          150,000
+M6    |                790,000 |           239,600 |       224,000 |         1,253,600 |          150,000
+M7    |                940,000 |           273,200 |       280,000 |         1,493,200 |          150,000
+M8    |              1,090,000 |           306,800 |       336,000 |         1,732,800 |          150,000
+M9    |              1,240,000 |           340,400 |       392,000 |         1,972,400 |          150,000
+M10   |              1,410,000 |           374,000 |       448,000 |         2,232,000 |          150,000
+M11   |              1,560,000 |           407,600 |       504,000 |         2,471,600 |          150,000
+M12   |              1,560,000 |           491,200 |       560,000 |         2,611,200 |          150,000
+TOTAL |             10,150,000 |         2,933,600 |     3,024,000 |        16,107,600 |        1,650,000
+Order coordination share of revenue: 63%
+
+==============================================================================
+CHART 7 - 90-DAY LAUNCH ROADMAP   (tab: Tab 1, China importer plan)
+Title: First paid orders by week 10, a go or stop call by week 13
+Caption: 90-day launch roadmap · 4 phases, 3 gates
+==============================================================================
+Phase 1 - Set up (Weeks 1-2)
+    - Register business name
+    - Book lawyer review
+    - Tax ID, bank account
+    - Write scam checklist
+Phase 2 - Learn and line up (Weeks 3-6)
+    - 30 trader interviews
+    - Join 4 partner schemes
+    - Start WhatsApp channel
+    - Vet 3 cargo agents
+  >> GATE 1: lawyer sign-off, 2 partner schemes live
+Phase 3 - First orders (Weeks 7-10)
+    - 3-5 paid orders
+    - First inspection booked
+    - Onboard 5 traders
+    - Post a guide each week
+  >> GATE 2: 3 paid orders, no client money held
+Phase 4 - Repeat (Weeks 11-13)
+    - Ask for referrals
+    - Check margin per order
+    - Hire help at 8+ orders
+    - Make go or stop call
+  >> FINAL GATE (go or stop): 5+ orders a month
