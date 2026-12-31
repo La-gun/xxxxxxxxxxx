@@ -1,0 +1,486 @@
+TRADE DESK - CONVERSATION EXPORT
+Exported 18 December 2026
+======================================================================
+
+SESSION CONTEXT (carried over from earlier sessions)
+----------------------------------------------------------------------
+- The user lives in the UK and is of Nigerian origin. They are looking for an unsaturated gap in cross-border money movement/trade that they can enter through licensed partners (never holding client funds), then package for partners and scale.
+- The leading idea ("gap A") is a WhatsApp-first, AI-assisted trade desk for UK diaspora small businesses trading with West Africa: vet suppliers, check documents and UK food compliance, coordinate shipping, and set up payment through licensed partners (Wise, Remitly Business, Grey, Afriex; Verto is both partner and competitor). A competitor check found payments are a commodity, but the full desk (vetting + documents + UK food compliance + WhatsApp service) appears unoccupied; UK food compliance is the sharpest unmet need.
+- Rule throughout: charge fees, never receive/pool/convert client money, never quote own exchange rates. Start as an introducer (no FCA licence needed), scale as a registered agent or white-label on a partner's licence.
+- The user has a separate NAFDAC folder on their own computer with a concept for food importation into the UK; it was not reachable from the cloud. They may upload it or share the folder via Remote Control.
+
+Where things are (repo branch ccr-00757323-gawem7):
+- Reports: workshop/strategy-research/reports/ — "Global corridor gaps from a UK base.md/.pdf" (shortlist of gaps A–D with partner pitches and UK legal routes), "Underserved money movement corridors.md", "Nigeria trade desk business plan.pdf".
+- Research notes: workshop/strategy-research/research_notes/ — especially "Gap A competitor scan/", "Global corridor gaps from a UK base/", "Nigeria China importer corridor/", "West Africa exporters corridor/".
+- Living business plan (Claude Docs): https://claude.ai/artifact/4paps7EF8co8E6Hz3eS4r1 — tabs: China importer plan (written assuming a Lagos base), West Africa exporters, Business model (canvas, revenue, roadmap, competitor check, operations workflow with deal tracker, key decisions).
+
+Open next steps the user may pick up: rebuild the plan around gap A from a UK base; review the NAFDAC food-import concept against the competitor findings; draft the WhatsApp bot FAQ/qualifying script; a "Product and technology" section (WhatsApp + AI + partner payment rails, stablecoins only via licensed partners); customer interview script; partner outreach emails.
+
+CLAUDE
+----------------------------------------------------------------------
+I'm back up to speed on the trade desk idea:
+
+- Leading idea (gap A): a WhatsApp-first trade desk for UK diaspora small businesses trading with West Africa. It would vet suppliers, check documents, cover UK food compliance and coordinate shipping. Payments go through licensed partners such as Wise, Remitly Business, Grey and Afriex.
+- Ground rules: you charge fees only. You never hold or convert client money and never quote your own exchange rates. You start as an introducer, then become a registered agent or run white-label on a partner's licence.
+- Where things stand: the reports and research notes are in the repo on branch `ccr-00757323-gawem7`. The living business plan is at https://claude.ai/artifact/4paps7EF8co8E6Hz3eS4r1.
+- Still missing: your NAFDAC food-import concept. It's on your own computer, so you'd need to upload it or connect the folder before I can review it.
+
+What would you like to do first? The open options are:
+1. Rebuild the plan around gap A from a UK base (the current tabs assume you're in Lagos).
+2. Review your NAFDAC food-import concept against what we found about competitors.
+3. Draft the WhatsApp bot's FAQ and the questions it asks to qualify new customers.
+4. Add a "Product and technology" section to the plan.
+5. Write a customer interview script.
+6. Draft outreach emails to the payment partners.
+
+======================================================================
+[1] YOU
+----------------------------------------------------------------------
+What is the business model for the trade desk?
+
+CLAUDE
+----------------------------------------------------------------------
+In one line: the trade desk earns fees for the work around a trade. The licensed partner moves the money, and you never touch it.
+
+## Who pays you
+
+1. The UK buyer pays a service fee. This is your main income, and you invoice it separately from the goods payment. It covers:
+- checking out the Nigerian or Ghanaian supplier and building a verification pack on them;
+- the import paperwork: EORI number, the preferential-tariff (DCTS) and rules-of-origin checks, the import risk category under the UK's border rules, advance notice of food imports on the government's IPAFFS system, and health certificates;
+- UK food-compliance checks. This is the sharpest need nobody else covers;
+- coordinating shipping;
+- a sourcing-agent fee, if you negotiate purchases for the buyer under a written agency agreement.
+
+2. The payment partner pays you a revenue share. You introduce the buyer to Verto, Afriex, Cedar, Grey and others, and they pay you a share of what they earn on the currency exchange. Hardly any partners publish their terms:
+- Verto pays a flat $100 per referred business, once it has converted $10,000. That's too thin, so you'd ask for a percentage of their exchange margin instead.
+- Fincra advertises up to 5% of its net revenue, recurring, but that page is about three years old.
+- You only learn the real figures by negotiating.
+
+## How the money moves
+
+1. The UK buyer pays from their own business account into the partner's account.
+2. The partner converts the sterling and pays the supplier's Nigerian or Ghanaian account.
+3. You invoice the buyer for your services and receive your revenue share from the partner.
+
+You never receive, pool or convert client money, and you never quote an exchange rate. That keeps you outside FCA licensing while you're an introducer.
+
+## How it grows
+
+| Stage | Legal setup | Main income |
+|---|---|---|
+| Start (months 0–6) | Introducer plus sourcing agent. You need a UK limited company, 2–3 introducer agreements and a lawyer's opinion on what needs a licence | Service fees plus a revenue share per introduction |
+| Scale | Registered agent of a licensed firm (about 1–3 months for the FCA to approve) | A commission on every transfer, plus fees |
+| Package | White-label desk run on a partner's licence | Platform revenue from your own branded trade desk |
+
+None of these stages needs your own payments licence. The plan advises against applying for one until volume proves it's worth it.
+
+## What isn't proven yet
+
+- Whether the numbers add up. Nobody has checked yet whether service fees plus the revenue share pay for the time each deal takes. Ten pilot importers are meant to answer that before any money is spent.
+- Partners going direct. A partner could deal with your customers directly after the first introduction, so the agreements need non-circumvention clauses.
+- How big the market is. Nobody has counted UK diaspora businesses importing from West Africa.
+- Food-safety risk. Nigerian food shipments are regularly rejected at the UK border. That risk is also why buyers would pay for the compliance service.
+
+The research hasn't set actual prices for the service fees yet. If you want, I can draft a fee schedule next: per-supplier vetting, per-shipment document packs and a monthly retainer. I'd then add it to the Business model tab of the living plan.
+
+======================================================================
+[2] YOU
+----------------------------------------------------------------------
+Is this not what NAFDAC does?
+
+CLAUDE
+----------------------------------------------------------------------
+No. NAFDAC covers part of it, and that part ends at the Nigerian side. The desk works across both ends of the trade.
+
+## What NAFDAC does
+
+NAFDAC is Nigeria's regulator for food, drugs and other regulated products. For food leaving Nigeria, it:
+- registers products and inspects the factories that make them;
+- issues export certificates, often alongside the agriculture quarantine service (NAQS, which issues plant-health certificates) and the export promotion council (NEPC);
+- enforces Nigerian standards and tries to cut rejections of Nigerian food abroad.
+
+It's a government body. It certifies that goods meet Nigeria's rules and the paperwork the destination country expects. It doesn't work for the UK buyer.
+
+## What NAFDAC doesn't do
+
+| Need | Who handles it today |
+|---|---|
+| UK import rules: advance notice on IPAFFS, the UK border's risk category, port health checks, UK labelling, UK limits on things like aflatoxin and pesticide residues | The buyer alone, or a UK customs broker. NAFDAC has no role on the UK side |
+| Checking whether a supplier is real, reliable and able to deliver | Nobody. NAFDAC registration shows a product is approved, not that the seller will deliver |
+| Putting a complete document pack together so the shipment clears at the UK end | The buyer, usually learning by trial and error |
+| Paying the supplier safely | Banks or payment apps, without any link to the trade documents |
+| Shipping and freight forwarding | Freight forwarders, booked separately |
+| One WhatsApp contact who handles all of the above | Nobody. This was the gap the competitor check found |
+
+## How they fit together
+
+NAFDAC is something the desk relies on, not a competitor. A NAFDAC export certificate is one item in the document pack the desk checks. Part of vetting a supplier is confirming their NAFDAC registration is genuine and current. The desk then covers everything NAFDAC can't: the UK border, the buyer's side, the payment and getting the shipment delivered.
+
+You could put it this way to customers: "NAFDAC says the product is allowed to leave Nigeria. We make sure it's allowed into the UK, that the supplier is real, and that you're paid up safely."
+
+## A question about your NAFDAC folder
+
+Your own NAFDAC folder may change this picture. Is your food-import concept built around the NAFDAC process itself, for example helping exporters get registered and certified? If so, that could be the supplier-side half of the same desk, and a strong one. Upload the folder or connect it and I'll review it against what we found about competitors.
+
+======================================================================
+[3] YOU
+----------------------------------------------------------------------
+Are we a UK custom broker now?
+
+CLAUDE
+----------------------------------------------------------------------
+No. The desk prepares and checks the paperwork before the shipment leaves, then hands it to a licensed customs broker, who makes the actual declaration. That's the same partner approach you're using for payments, applied to customs.
+
+## What a customs broker does
+
+A customs broker (HMRC calls them a customs agent or intermediary) submits the import declaration to HMRC's customs system on the importer's behalf. Depending on how they act for the importer, they can be jointly liable for any duty and VAT that's wrong. They also need customs software, specialist expertise and insurance.
+
+In the UK you don't need a licence to act as a customs agent, so you could become one later. You don't need to at the start, and I'd advise against it:
+- Liability. A broker who acts in their own name on the importer's behalf (indirect representation) can be pursued for unpaid duty and VAT on goods they never owned.
+- Cost and skill. Classifying goods under the tariff, valuing them and handling HMRC queries is a trade of its own, with established competitors.
+- Distraction. It pulls you away from the part nobody else does.
+
+## Who does what
+
+| Task | The desk | Customs broker or freight forwarder |
+|---|---|---|
+| Check the supplier is genuine, including their NAFDAC status | ✅ | |
+| Confirm the product is allowed into the UK and which border risk category applies | ✅ | |
+| Collect and check the documents: invoice, packing list, certificate of origin, health certificate, NAFDAC export certificate | ✅ | |
+| Check the buyer has an EORI number and whether the goods qualify for the duty-free trade scheme (DCTS) | ✅ (checks it's in place) | |
+| Advance notice of food imports on IPAFFS | Prepares it, or the broker files it | Can file it |
+| Submit the customs declaration to HMRC | | ✅ |
+| Pay duty and VAT, deal with port health inspections | | ✅ (with the buyer) |
+| Book freight | Coordinates | ✅ |
+
+## How you earn from it
+
+- The broker pays you a referral fee, or you agree a bundled price with them.
+- Your document-pack fee covers the preparation work, which is the bit that prevents shipments being rejected or held at the border.
+- If volume later justifies it, you could bring customs work in-house or buy a small brokerage. That's a scale option, not a starting requirement.
+
+To the customer it can still feel like one service ("we sort it all out"), as long as your contracts say clearly who is legally responsible for what.
+
+I can add a customs broker to the partner list in the plan and draft an outreach note to two or three brokers who work with UK food importers. Do you want me to?
+
+======================================================================
+[4] YOU
+----------------------------------------------------------------------
+yes, add brokers to the partner list. So are we going be based in country of origin?
+
+CLAUDE
+----------------------------------------------------------------------
+I've added customs brokers to the partner list in the Business model tab of the [business plan](https://claude.ai/artifact/4paps7EF8co8E6Hz3eS4r1). The new entry says the broker files the HMRC declaration and handles duty, VAT and port health. You prepare and hand over the document pack and carry none of the duty liability. You'd pick brokers who already clear West African food at Felixstowe, Tilbury, London Gateway or Heathrow, and take a referral fee or a bundled price.
+
+## Where you're based
+
+No, you stay in the UK, and the business stays a UK company. For gap A the UK is the right base, because your paying customers are UK importers. They pay in sterling, through UK partners, for help clearing the UK border. Being based in Nigeria would put you away from them.
+
+The supplier side still needs someone in the country of origin. You can cover that with a partner instead of moving there:
+
+| Where | Who | What they do |
+|---|---|---|
+| UK | You (UK limited company) | Win and serve customers, check documents, food compliance, manage partners, the WhatsApp desk |
+| Nigeria / Ghana | A paid field partner (a freelancer or small agent, paid per job or on a retainer) | Visit suppliers, check stock and packaging, confirm NAFDAC registration is real, chase export certificates, inspect before shipment |
+| Nigeria / Ghana | Testing labs, NAFDAC consultants, freight forwarders | Lab tests (aflatoxin, pesticide residues), registration paperwork, getting goods to the port |
+
+Some practical points:
+- Visit occasionally. A trip or two a year to meet key suppliers and your field partner builds the trust that a remote desk lacks.
+- Use a Nigerian company only later. You'd need one if you hire staff there or run gap B, the China corridor, at scale. Gap A doesn't need it.
+- Tax. If a Nigerian business pays you a commission, Nigeria withholds 10% because you're not resident there, so price your contracts to cover it. Most of gap A's income comes from UK customers and UK partners, so this rarely applies.
+
+Your NAFDAC concept could matter here too. If it's about helping exporters get NAFDAC registration and certificates, it could become the Nigerian half of the desk. That half could be run by your field partner, or become its own small service.
+
+I haven't drafted the outreach note to brokers yet. Do you want that next, or a job description for the field partner?
+
+======================================================================
+[5] YOU
+----------------------------------------------------------------------
+So what enforcement will back me up?
+
+CLAUDE
+----------------------------------------------------------------------
+Not much, in practice. Legal remedies exist, but for a typical small shipment of £5,000–£30,000 they're too slow and expensive to rely on. Your real protection has to come from preventing problems before money moves. That's also what makes the desk worth paying for.
+
+## What backs you up, by who might let you down
+
+| Who lets you down | What legally backs you | How well it works |
+|---|---|---|
+| A UK client doesn't pay your fee | Your terms of business under English law. You can claim online through HMRC-free small claims (Money Claim Online, up to £10,000) and add statutory late-payment interest | Works well. Better still, take fees upfront or a deposit before work starts |
+| A payment partner goes round you to your client, or stops paying commission | Your introducer agreement under English law, with non-circumvention and commission clauses, in UK courts | Works if the agreement is drafted properly. These are large UK-regulated firms that care about their reputation |
+| A payment partner mishandles the client's money | The partner is FCA-regulated and must safeguard client funds. Small-business clients can complain to the Financial Ombudsman Service, free | Strong. This is a main reason to keep money with licensed partners |
+| A Nigerian or Ghanaian supplier takes the money and doesn't deliver, or ships the wrong goods | Contract under English law with an arbitration clause. Nigeria and Ghana have both signed the New York Convention, so arbitration awards can be enforced there. UK court judgments can also be registered in both countries under reciprocal-enforcement laws | Weak for small deals. It takes months to years and costs more than most shipments are worth |
+| A supplier is fraudulent | Report it to Action Fraud in the UK, and to Nigeria's anti-fraud agency (EFCC) or Ghana's police. Report fake or unregistered products to NAFDAC (or Ghana's FDA) | Useful to record and deter, but rarely gets the money back |
+| A shipment fails UK food rules | Nothing. The rules work against the importer: the goods are detained or destroyed | This is the risk that creates demand for your service |
+
+## What actually protects your clients
+
+1. Vetting. Check company registration, NAFDAC numbers, references and site visits by your field partner. Keep a list of approved suppliers and a list to avoid.
+2. Staged payment. For example, a 30% deposit and the 70% balance once the pre-shipment inspection passes and the shipping documents are issued. Set it up through the partner so the client's money only moves when each condition is met.
+3. Pre-shipment inspection and lab tests in the country of origin, before the balance is paid.
+4. Letters of credit through the client's bank for larger orders, roughly £50,000 and up. The bank only pays when the correct documents are presented.
+5. Standard contract templates for clients to use with suppliers, under English law with an arbitration clause. Even when enforcement is unlikely, the clause discourages bad behaviour.
+6. The community. In diaspora trade, a supplier's reputation in the network often deters more than a court does. Your list of verified suppliers becomes that reputation system.
+
+## Protecting yourself
+
+- Your terms should say you advise and coordinate. You don't guarantee what suppliers do, how customs decides, or what the border rejects. Cap your liability at the fee paid.
+- Get professional indemnity insurance before your first paid deal, because you're giving compliance advice.
+- Keep records of every check you made. They show you took reasonable care.
+
+The legal points above come from general knowledge, not this session's research, and enforcement rules in Nigeria are known to be strict on deadlines. A UK lawyer should confirm them when reviewing the introducer agreements already in the plan.
+
+Should I add a "Risk and recourse" section to the Business model tab, or draft the standard supplier contract template?
+
+======================================================================
+[6] YOU
+----------------------------------------------------------------------
+So currently people import without the trade desk, what is the trade desk solving that is not enforced through a UK law? Is this just a nicecto have service?
+
+CLAUDE
+----------------------------------------------------------------------
+Your instinct is right, and this is the weakest point in the plan. For a lot of today's importers, the desk is a nice-to-have.
+
+## What UK law enforces, and on whom
+
+UK law makes the importer comply: correct customs declarations, food-safety standards, advance notice of food imports, labelling and the border's risk category. It doesn't make anyone use a service to get there. The desk works like an accountant: the law forces you to file tax returns, not to hire an accountant. People hire one when doing it themselves costs more or is riskier.
+
+## How people import today without a desk
+
+- Established importers have suppliers they've used for years, a cargo agent and a customs broker. For them the desk adds little.
+- Informal and semi-formal importers use groupage cargo agents, mixed shipments, goods in personal luggage and relatives at the Nigerian end. Compliance is often patchy, and enforcement is uneven enough that many get away with it.
+- The real competitor is doing nothing and hoping. As long as enforcement is weak, that's cheaper than paying you.
+
+## When it becomes a must-have
+
+The desk is only a painkiller where a problem is costly and likely:
+
+| Customer | Why they'd need it | How strong the need is |
+|---|---|---|
+| Importers who have just lost a shipment or been scammed | They've felt the cost: goods destroyed at port health, a deposit gone, a supplier who vanished | Strong, but only after something has gone wrong |
+| Importers selling to supermarkets, wholesalers or online marketplaces | These buyers demand traceability, lab results, correct labels and compliance paperwork. The rules are enforced by the customer's customer, not the state, and they're enforced reliably | Strongest, because the requirement doesn't depend on border enforcement |
+| New importers, or people moving from informal to formal trade | They don't know the rules and have no trusted suppliers | Medium. Willing to pay, but small volumes |
+| Nigerian and Ghanaian exporters trying to break into the UK | Without the right paperwork and test results their goods can't get into UK retail | Strong. This may be where your NAFDAC concept fits |
+| Established importers with steady suppliers | Already have a working system | Weak. A nice-to-have |
+
+Enforcement may also be getting stricter: the FSA's food crime unit seizures, the recalls of palm oil with illegal dyes, and 235 tonnes of animal products seized in 2024. But it's still unclear when the full physical checks at the UK border start. Some reports say they've been deferred to January 2027. A business that only works if enforcement tightens is a bet, not a sure thing.
+
+## What I'd change
+
+1. Re-aim the target customer. Sell to businesses whose buyers demand compliance (retail, wholesale, online marketplaces), and to West African exporters trying to reach those buyers. Don't sell "safer importing" to established importers.
+2. Sell access, not safety. "We get your products onto UK shelves" is something people pay for. "We help you avoid a risk you've dodged so far" isn't.
+3. Test the pain before building anything. In the ten interviews, ask:
+    - In the last 12 months, have you had goods held or destroyed, a supplier who didn't deliver, or a buyer who rejected your paperwork? What did it cost?
+    - Has a retailer or wholesaler ever turned you down over paperwork or test results?
+    - Who handles compliance for you today, and what do you pay them?
+
+    If fewer than about three in ten have had a costly problem or been turned down by a buyer, it's a nice-to-have for that group, and you should move towards the supplier side.
+
+Your NAFDAC concept may matter more than the plan assumes. If it's about getting Nigerian food ready for UK and international markets, it could be the must-have version of this business. Do you want to share it now, or should I first rewrite the interview script around this pain test?
+
+======================================================================
+[7] YOU
+----------------------------------------------------------------------
+So rather than the obvious customer, are there high value customers we can service?
+
+CLAUDE
+----------------------------------------------------------------------
+Yes. The higher-value customers are mostly businesses that are forced to comply, either by UK law or by their own buyers, and that move bigger volumes. None of the options below was in the earlier research, so treat them as hypotheses to check.
+
+## Five higher-value customer groups
+
+| Customer | What forces them to comply | What you'd sell | Value | How well it fits you |
+|---|---|---|---|---|
+| 1. West African cosmetics and personal-care brands selling into the UK (shea butter, black soap, hair and skin products) | UK law. Every cosmetic sold in Great Britain needs a UK-based Responsible Person, a safety assessment and notification on the government's product database. A Nigerian brand can't legally sell here without one | Act as their UK Responsible Person or arrange one, plus the safety assessment (through a partner), labelling and notification. Charge a set-up fee plus an annual retainer per product line | High and recurring | Strong. This answers your enforcement question directly: the law requires a UK-based party, and that party can be you |
+| 2. UK buyers of West African ingredients (food and cosmetics makers, importers of ginger, sesame, shea, cashew, hibiscus) | Their own buyers and auditors. Supermarkets and certification schemes demand traceability, lab results for aflatoxin and pesticide residues, and ethical-sourcing checks under the Modern Slavery Act | Finding and auditing suppliers in Nigeria and Ghana, testing before shipment, traceability files. Charge per supplier plus per shipment | High: containers, not boxes | Good. Big inspection firms such as SGS and Bureau Veritas serve the large suppliers; the small ones fall through the gap |
+| 3. West African exporters and food processors aiming at UK retail | UK retailers' and wholesalers' requirements, and the need for a named UK food business on the label | Getting them ready for export: NAFDAC and lab paperwork, UK-compliant labels, introductions to UK buyers. A retainer, or a commission on orders won | Medium to high | Strong. This is probably where your NAFDAC concept sits |
+| 4. Payment firms and freight forwarders on the corridor (Verto, Afriex, cargo agents) | Their own regulators. Payment firms must check that their clients' trade is genuine to stop money laundering disguised as trade. Freight forwarders lose money when shipments are detained | Supplier and document checks sold to them, unbranded, for their small-business clients. Charge per check or a monthly fee | High through volume | Strong. This is your "package it for partners" exit from the start |
+| 5. Development and trade-support programmes (UK Trade Partnerships Programme, the International Trade Centre, Germany's GIZ, Nigeria's export promotion council) | Their funding targets, which require getting African small businesses export-ready | Paid contracts to prepare groups of 10–50 exporters for UK trade | High per contract, but bidding is slow | Good to add once you have case studies |
+
+## Where to start
+
+Start with groups 1 and 3 together, then add 4:
+
+1. Cosmetics Responsible Person service. UK law creates the demand, the fees recur, and you never touch goods or money. The risk is that you take on legal duties for product safety, so you'd work with a qualified cosmetic safety assessor and get insurance.
+2. Export readiness for West African food and cosmetics brands. Same clients and skills, and it could be built on your NAFDAC concept.
+3. Unbranded document checks for payment partners. Once you've checked 50–100 suppliers, sell that verification to Verto, Afriex and cargo agents. This group turns the desk into infrastructure.
+
+This also fixes the nice-to-have problem. Customers 1, 2 and 4 face rules they can't ignore, so they can't take the "do nothing and hope" option.
+
+## What needs checking before you commit
+
+- What exactly the Responsible Person role requires, what it costs to set up and which insurance you'd need. Also how many West African brands already sell in the UK without one.
+- Whether prepacked food sold in Great Britain must now show a UK address, and on what date that applies. I'm not certain of the current rule.
+- What existing Responsible Person services and export-readiness consultancies charge, and whether any of them focus on West Africa.
+- Whether payment partners would pay for third-party trade checks, or only do them in-house.
+
+Should I run a focused research round on groups 1, 3 and 4, covering market size, rules, competitors and pricing, and then rewrite the Business model tab around them?
+
+======================================================================
+[8] YOU
+----------------------------------------------------------------------
+Before we write a plan, as a responsible person what is the exposures?
+
+CLAUDE
+----------------------------------------------------------------------
+Being a Responsible Person means taking on real legal liability, including criminal liability, for products other people make. It's manageable, but only with strict rules on which products and clients you accept. Here are the main exposures, from general knowledge of the UK cosmetics rules. A regulatory lawyer should confirm them before you sign any client.
+
+## What you'd be legally responsible for
+
+Under the UK Cosmetics Regulation, the Responsible Person must:
+- make sure every product is safe, backed by a safety report from a qualified assessor;
+- hold a product information file at the UK address printed on the label, and keep it for 10 years after the last batch is sold;
+- notify each product on the government's cosmetics database before it goes on sale;
+- check the label (ingredients, warnings, batch number, your name and address) and that any claims are justified;
+- confirm the factory follows good manufacturing practice;
+- report serious reactions to the regulator and carry out recalls and corrective action when needed.
+
+Local Trading Standards and the Office for Product Safety and Standards enforce these duties.
+
+## Your exposures
+
+| Exposure | What could happen | How serious |
+|---|---|---|
+| Banned or restricted ingredients | This is the big one for West African products. Skin-lightening creams with mercury, hydroquinone or steroids such as clobetasol are banned and are a long-standing Trading Standards priority. Heavy metals and microbial contamination are also risks in small-batch soaps and butters | Very high. Criminal prosecution, recalls, your name in the press |
+| Criminal offences | Selling a product that breaks the rules is an offence. Fines can be unlimited, and some offences carry a short prison term | High. A defence exists if you can show you took every reasonable step, so your records matter |
+| Directors personally | Acting through a limited company helps, but directors can still be prosecuted if an offence happened with their consent or through their neglect | Medium to high |
+| Being the importer by accident | By law the UK importer is the Responsible Person by default. If you also import the goods, you face strict liability for injuries under the Consumer Protection Act, with no need to prove fault | High. Keep the importing role and the Responsible Person role separate |
+| Product-liability claims | Customers with burns, allergic reactions or poisoning could sue. Your name is on the label, so you're the first one they'll contact | Medium to high, depending on product type |
+| The brand changes things without telling you | A new formula, a new supplier or a bad batch, while your safety file still describes the old product | High. It's the commonest way a compliant product becomes a non-compliant one |
+| Liability that outlasts the client | Products carrying your address stay on shelves after the client leaves, and you must keep files for 10 years | Medium. It needs contract terms and storage |
+| Recall costs | Pulling stock back, notifying the regulator, disposal | Medium. Can be insured, sometimes |
+| Getting your money back from the brand | Their promise to cover your losses is only as good as your ability to enforce it in Nigeria or Ghana, which is weak, as we discussed | High. Assume you can't recover from them |
+| Northern Ireland | Northern Ireland follows EU rules and needs an EU Responsible Person. Your role would cover Great Britain only | Low, but say so in the contract |
+
+## How to keep it manageable
+
+1. Refuse risky categories. No skin lighteners, no medicinal claims, no products for children, nothing applied near the eyes. This alone removes most of the exposure.
+2. Test before you sign. Each product, and then each batch or a sample of batches, goes to an independent UK lab for heavy metals, mercury, hydroquinone, steroids and microbes. Bill the testing to the client.
+3. Use a qualified safety assessor as a partner. Never write safety reports yourself.
+4. Collect evidence from the factory: proof of good manufacturing practice, ingredient specifications from suppliers, NAFDAC or Ghana FDA registration. Small factories often can't provide this, so it doubles as a screening test.
+5. Write the mandate carefully. The brand must notify you of any change to formula or supplier, or you can withdraw. You can suspend sales at once. Fees are paid upfront. Ending the contract covers file retention and moving the role to someone else.
+6. Don't be the importer. Someone else imports. You hold only the Responsible Person mandate.
+7. Get insurance. Product liability, professional indemnity and, if possible, recall cover. Insurers' questions will show you what they think is risky, and some will refuse certain categories.
+8. Act through a limited company and keep a due-diligence record for every product. That record is your defence.
+
+## What this means for the business
+
+- Higher fees. Liability is what the client is paying you to take on, so charge accordingly.
+- Competitors exist. The general Responsible Person market already has established providers. Your advantage would be West African knowledge: knowing which products are likely to fail, plus a field partner who can visit factories.
+- Fewer, cleaner clients. If your rules turn away a large share of applicants, the market may be smaller than it looks. That's a useful thing to find out in the interviews.
+
+Open questions for a lawyer and an insurer:
+- What criminal penalties and defences apply today, given that the enforcement regulations date from 2013?
+- Does Consumer Protection Act liability reach a Responsible Person who isn't the importer?
+- Will insurers cover an independent Responsible Person for West African products, and at what premium?
+
+Should I put these exposures and safeguards into the research round, together with what insurers and existing Responsible Person providers charge, before we write the plan?
+
+======================================================================
+[9] YOU
+----------------------------------------------------------------------
+I am struggling to find a business here
+
+CLAUDE
+----------------------------------------------------------------------
+That's an understandable reaction, and it doesn't mean there's no business here. It mostly reflects how we've been working.
+
+## Why it feels this way
+
+1. Desk research only ever finds objections. Every round has asked "what could go wrong?", and every idea has an answer to that. That includes businesses that clearly make money: Verto, the customs brokers, the existing Responsible Person providers and the cargo agents. Research can't find demand. Only conversations with customers can.
+2. Your safety rule removes the easy money. Never touching funds is the right call. But the most profitable part of this corridor is the currency margin, and that goes to the licensed firms. What's left for you is service work, which is real income but looks modest on paper.
+3. We've kept widening the search. Payments, a trade desk, customs, NAFDAC, cosmetics: each new option added risks without a first customer to anchor it. A business usually starts narrow: one customer type, one problem, one price.
+
+## What I'd do instead
+
+Stop researching for 30 days and have ten conversations:
+- five UK businesses selling African food or beauty products: shops, wholesalers, online sellers;
+- five Nigerian or Ghanaian producers who want to sell in the UK.
+
+Ask each the same three questions:
+1. What's the most expensive or frustrating problem you've had getting goods from West Africa into the UK?
+2. What do you do about it now, and what does that cost you?
+3. If someone fixed it for £X, would you pay now?
+
+The test: if three of the ten say "yes, do it for me" to the same problem, that's your business, whatever it turns out to be. If nobody does, you've spent a month and very little money finding out this corridor isn't the right one. That's a good result too, not a failure.
+
+## Two questions back to you
+
+- What's in your NAFDAC folder? It was your own idea before any of this research, and it may already point at a problem you've seen first-hand. That's usually a better starting point than a gap found on paper.
+- What do you want from this? For example, extra income alongside a job, a full-time business within a year, or something to build and sell. And how much time and money can you put in? The right answer looks very different for each.
+
+Tell me those and I'll help you choose one narrow thing to test. Or, if you'd rather, step back and look at whether a different area suits you better. That would be a reasonable outcome too.
+
+======================================================================
+[10] YOU
+----------------------------------------------------------------------
+Can revisit this? Can you do a comprehensive critique of the whole conversation and lets pick up building blocks
+
+CLAUDE
+----------------------------------------------------------------------
+Here's an honest review of all the work so far, including where I went wrong, followed by the parts worth keeping.
+
+## Part 1: Critique
+
+### The approach
+1. We started from the market, not from you. The brief was "find an unsaturated gap in cross-border money movement". That sent us hunting through dozens of corridors on paper. Nobody ever recorded your skills, money, time, network or what you want from this. Without those, every option looks equally possible and equally doubtful.
+2. Desk research did all the work, and customers did none. Four reports and a living plan were built without a single customer conversation. Research is good at finding risks and competitors. It can't show demand. That's why every round ended with "but we don't know if anyone will pay".
+3. The safety rule came before the money question. "Never hold client funds, start as an introducer" was right on risk. But it hands the most profitable part of the corridor, the currency margin, to the partners. We never checked whether what's left (fees plus a thin commission) pays enough. The only published figures are Verto's $100 per referral and Fincra's "up to 5%" from about three years ago.
+4. The focus kept moving. Lagos plan → UK base → four gaps → trade desk → NAFDAC → customs → enforcement → five new customer groups → cosmetics Responsible Person. Each move came from a single question, not new evidence. The scope grew, and so did the list of risks.
+
+### What the plan got wrong or overstated
+5. "The full desk is unoccupied" was read as an opportunity. An empty space can also mean nobody wants it. The competitor scan found nobody offering it. It didn't find anyone asking for it.
+6. "UK food compliance is the sharpest unmet need" was inferred from enforcement news: recalls, a bushmeat arrest, seizures. Those show some importers are caught, not that importers would pay to avoid it. You spotted this yourself with the "nice-to-have" question.
+7. The market size was never measured. Nobody has counted UK diaspora import businesses. The £1.5bn diaspora food market comes from one study, and it measures sales, not import businesses.
+8. No unit economics. We never set hours per deal, a fee per deal, or how many deals a month you'd need to live on.
+
+### My own mistakes in this conversation
+9. I explained the business model too confidently. I set out fees and revenue shares from the report without saying clearly that none of it was priced or tested.
+10. I edited the plan before anything was tested. I added customs brokers to the partner list when you asked. That's harmless, but it polished a plan that rests on untested assumptions.
+11. I contradicted my own advice. Right after agreeing the desk might be a nice-to-have and recommending customer interviews, I proposed five new customer groups and another research round. I offered research three times in this conversation. That widened the search when it needed narrowing.
+12. The Responsible Person idea clashed with your rule. You chose to stay out of holding client money to keep your risk low. Being a cosmetics Responsible Person puts criminal and product liability on you for other people's products. I should have pointed out that clash when I suggested it, not one answer later.
+13. A small error. In the enforcement table I wrote "HMRC-free small claims". That was garbled. Money Claim Online is the court service for small claims and has nothing to do with HMRC.
+14. Your own NAFDAC concept never got looked at. It's the one idea that came from you, and it stayed on the sidelines because the folder couldn't be reached from the cloud.
+
+## Part 2: Building blocks
+
+### What's worth keeping
+| Block | What it is | Why it lasts |
+|---|---|---|
+| 1. Never hold client funds | Licensed partners move the money. You charge fees | Keeps you clear of the FCA, the CBN and fraud liability. Any version of the business can use it |
+| 2. Your position | UK-based, of Nigerian origin, trusted on both sides | It's the one advantage competitors can't easily copy |
+| 3. Knowledge of the corridor | UK import rules (advance notice of food imports on IPAFFS, the border's risk categories, the duty-free DCTS scheme), the NAFDAC export side, the list of payment partners, the legal routes (introducer, then agent, then white-label) | Already researched and written down. It would cost a newcomer months |
+| 4. Supplier verification | Checking that a West African supplier is real, registered and able to deliver | Every version needs it: importers, buyers, exporters, payment partners. It's your most reusable skill |
+| 5. The demand filter | Charge where someone is forced to comply, by law or by their own buyer, not where it's merely sensible | Turns a nice-to-have into a must-have. Use it to judge any idea |
+| 6. Prevention, not enforcement | Staged payments, inspection before shipment, vetting | Courts across borders are too slow for small deals, so prevention is what people would actually pay for |
+| 7. Operations workflow | The eight-step deal process and the deal tracker in the plan | Ready to use once there's a customer |
+| 8. The open questions | Market size, partner terms, willingness to pay | They become the interview script |
+
+### Park these for now
+- Property payments (gap C), Gulf remittances (gap D), consumer remittance, your own payments licence: wrong fit or wrong timing.
+- The China corridor (gap B): it needs someone on the ground in Lagos.
+- Being the Responsible Person yourself: keep it only as a service you resell from a partner.
+- The full trade desk: bring it back only if interviews show demand.
+
+### Missing blocks that matter most
+- Block 0, you. Your skills and work background, how many hours a week, how much money you can risk, the income you're aiming for, how long you'll give it, and what you enjoy.
+- Your NAFDAC concept.
+- Evidence from ten customers.
+
+## Three ways to put the blocks together
+
+| Option | Blocks used | Customer | First test (30 days, under £500) |
+|---|---|---|---|
+| A. UK-readiness for West African producers | 2, 3, 4, 5, plus your NAFDAC concept | Nigerian and Ghanaian food or cosmetics producers who want UK buyers | Offer five producers a paid "UK-ready review" at around £150–£300. Success means two of them pay |
+| B. Supplier verification reports | 2, 4, 6 | UK buyers and importers about to deal with a new West African supplier | Sell one verification report, priced at about £100–£250, to three buyers in your network |
+| C. Introducer income only | 1, 2 | Diaspora businesses paying West Africa | Sign one partner agreement and refer ten businesses. Treat it as side income, not the business |
+
+The prices above are my guesses to test, not figures from the research.
+
+My leaning is A, with B as the add-on. A uses the one idea that came from you, sells to people who have to meet UK requirements to reach UK buyers, and builds the supplier-checking skill that B and the partner deals depend on later.
+
+Before choosing, I need two things from you:
+1. Block 0: your background, time, budget and goals. A few lines is enough.
+2. Your NAFDAC concept: paste the key points here, upload the files, or attach the folder.
+
+Once I have those, I'll help you choose one option and write its 30-day test: the interview script, an offer of one or two paragraphs, and a price.
